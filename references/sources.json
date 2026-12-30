@@ -1,0 +1,26 @@
+[
+  {
+    "id": "R1",
+    "citation": "Surace and Tagliacozzo, Fermionic Gaussian states: an introduction to numerical approaches, v2",
+    "url": "https://arxiv.org/abs/2111.08343v2",
+    "context": "sections 3.2–3.8, develops covariance, Wick expansion and restrictions to subsystems."
+  },
+  {
+    "id": "R2",
+    "citation": "Kádár, Keyl and Schlingemann, Entanglement distillation from quasifree Fermions",
+    "url": "https://arxiv.org/abs/1003.2797",
+    "context": "section 5, uses strong cross correlations for mode selection. Theorem 5.1 treats a parity-conditioned figure of merit with a vanishing local covariance block. The present deterministic product overlap permits both local blocks to be nonzero."
+  },
+  {
+    "id": "R3",
+    "citation": "Deift, Its and Krasovsky, Eigenvalues of Toeplitz matrices in the bulk of the spectrum",
+    "url": "https://arxiv.org/abs/1110.4089",
+    "context": "Theorem 1.3 and section 5, supply the spacing input and phase normalization."
+  },
+  {
+    "id": "R4",
+    "citation": "Fermi-Sea-Phase-Readout",
+    "url": "https://github.com/GoGoKo699/Fermi-Sea-Phase-Readout",
+    "context": "studies phase information in separated windows. Here all complementary modes are accessible and the target is a joint state."
+  }
+]

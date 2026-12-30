@@ -1,0 +1,12 @@
+# How many Bell pairs can a Fermi sea deliver?
+
+A block of L sites in a half-filled Fermi sea has entanglement entropy of order log L. A deterministic local Gaussian extractor can deliver only order (log L)^(2/3) mode pairs at fixed joint fidelity. Selecting the most entangled orbitals is exactly optimal, even with local Gaussian auxiliary modes and discards.
+
+- Question, hypotheses and conventions: science/model.md
+- Argument and limits: science/result.md
+- Attribution and earlier results: references/README.md
+- Entry from the literature: learning/BRIDGE.md
+- Dependencies and study questions: learning/MILESTONES.md
+- Reproduction: verification/README.md and verification/verify.py
+
+Start by diagonalizing the block correlation matrix. One eigenvalue specifies one two-mode pair. The hard part is to control joint overlap when a local channel mixes the retained modes with modes that are subsequently discarded.
