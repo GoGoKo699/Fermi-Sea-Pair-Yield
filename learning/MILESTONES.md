@@ -41,3 +41,7 @@ Use the [proof](../science/result.md) and [finite examples](../verification/READ
 28. **What is the single-pair penalty?** Expand the negative logarithm at zero.
 29. **Why a cubic exponent?** Sum the squared logit spacings.
 30. **Which yield survives?** Invert the limiting overlap at fixed fidelity.
+
+## Applying the final milestone to [balanced pairs across a discarded interval](../science/separated-windows.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) (Cambridge, 2018) for the operational meaning of trace distance and fidelity. Turn the sum of edge deficits into a joint fidelity bound. Use both parity rectangles in the converse. Compare your calculation with the [finite check](../verification/check_separated_windows.py).
